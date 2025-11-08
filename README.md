@@ -1,5 +1,13 @@
-## Hi there 👋
+## Hi there 👋 I am xuduyinuo~
 
+🌱 I’m currently a research fellow at DLMU University.
+🔭 I'm interested in Knowledge Graph and LLM.
+
+📺 My Blog: https://blog.xuduyinuo.cn
+
+![xuduyinuo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=xuduyinuo&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xuduyinuo&layout=compact)
 <!--
 **xuduyinuo/xuduyinuo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
